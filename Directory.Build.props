@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <FooSdkDir Condition="'$(FooSdkDir)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\work\foo-sdk-2026-12-03'))</FooSdkDir>
+  </PropertyGroup>
+</Project>
